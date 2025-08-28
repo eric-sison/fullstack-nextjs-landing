@@ -80,6 +80,7 @@ export default function Home() {
           <p className="text-muted-foreground text-sm">
             &copy; {new Date().getFullYear()} —
             <Link
+              title="Linkedin profile"
               target="__blank"
               href="https://www.linkedin.com/in/eric-sison-5b1235303/"
               className="hover:underline underline-offset-2 no-underline"
