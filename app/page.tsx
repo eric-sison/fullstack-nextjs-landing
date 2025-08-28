@@ -1,103 +1,87 @@
-import Image from "next/image";
+import Nextjs from "@/components/svg/Nextjs";
+import TailwindCSS from "@/components/svg/Tailwind";
+import Shadcnui from "@/components/svg/Shadcn";
+import Hono from "@/components/svg/Hono";
+import DrizzleORM from "@/components/svg/Drizzle";
+import PostgreSQL from "@/components/svg/Postgres";
+import Vitest from "@/components/svg/Vitest";
+import Playwright from "@/components/svg/Playwright";
+import Docker from "@/components/svg/Docker";
+import GitHub from "@/components/svg/Github";
+import Link from "next/link";
+import { DotBackground } from "@/components/DotBackground";
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <DotBackground>
+      <div className="flex flex-col justify-center pt-20">
+        {/* Hero Section */}
+        <section className="px-6 py-16 md:py-24">
+          <div className="mx-auto max-w-4xl text-center">
+            <h1 className="text-primary mb-6 text-4xl font-bold text-balance sm:text-5xl md:text-6xl">
+              A Production-Ready Next.js Boilerplate
+            </h1>
+            <p className="text-muted-foreground mx-auto mb-8 max-w-2xl text-lg text-pretty sm:text-xl">
+              A modern, fully-configured, and minimal Next.js starter template.
+              Skip the setup and start building immediately!
+            </p>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
-        </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
+            <Link
+              href="https://github.com/eric-sison/nextjs-boilerplate"
+              target="__blank"
+              className="bg-primary text-primary-foreground rounded-md px-4 py-2 font-semibold"
+            >
+              Get Started!
+            </Link>
+          </div>
+        </section>
+
+        {/* Built using label */}
+        <section className="mb-6 flex items-center justify-center px-4">
+          <h3 className="text-muted-foreground text-base sm:text-lg">
+            Built using:
+          </h3>
+        </section>
+
+        {/* Tech icons */}
+        <section className="px-4 sm:px-8 md:px-16 lg:px-24">
+          <ul className="grid grid-cols-3 justify-items-center gap-6 sm:grid-cols-4 md:grid-cols-5 lg:flex lg:flex-wrap lg:justify-center lg:gap-10">
+            <li title="Next.js">
+              <Nextjs className="size-10 sm:size-12" />
+            </li>
+            <li title="Tailwind CSS">
+              <TailwindCSS className="size-10 sm:size-12" />
+            </li>
+            <li title="Shadcn UI">
+              <Shadcnui className="size-10 invert sm:size-12 dark:invert-0" />
+            </li>
+            <li title="Hono.js">
+              <Hono className="size-10 sm:size-12" />
+            </li>
+            <li title="Drizzle ORM">
+              <DrizzleORM className="size-10 sm:size-12" />
+            </li>
+            <li title="Postgresql">
+              <PostgreSQL className="size-10 sm:size-12" />
+            </li>
+            <li title="Vitest">
+              <Vitest className="size-10 sm:size-12" />
+            </li>
+            <li title="Playwright">
+              <Playwright className="size-10 sm:size-12" />
+            </li>
+            <li title="Docker">
+              <Docker className="size-10 sm:size-12" />
+            </li>
+          </ul>
+        </section>
+
+        <footer className="fixed bottom-0 flex w-full justify-center py-7">
+          <p className="text-muted-foreground text-sm">
+            &copy; {new Date().getFullYear()} — Eric C. Sison
+          </p>
+        </footer>
+      </div>
+    </DotBackground>
   );
 }
