@@ -78,7 +78,14 @@ export default function Home() {
 
         <footer className="fixed bottom-0 flex w-full justify-center py-7">
           <p className="text-muted-foreground text-sm">
-            &copy; {new Date().getFullYear()} — Eric C. Sison
+            &copy; {new Date().getFullYear()} —
+            <Link
+              target="__blank"
+              href="https://www.linkedin.com/in/eric-sison-5b1235303/"
+              className="hover:underline underline-offset-2 no-underline"
+            >
+              Eric C. Sison
+            </Link>
           </p>
         </footer>
       </div>
