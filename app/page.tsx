@@ -19,7 +19,7 @@ export default function Home() {
         <section className="px-6 py-16 md:py-24">
           <div className="mx-auto max-w-4xl text-center">
             <h1 className="text-primary mb-6 text-4xl font-bold text-balance sm:text-5xl md:text-6xl">
-              A Production-Ready Next.js Boilerplate
+              A Production-Ready Next.js Boilerplate - this is a test
             </h1>
             <p className="text-muted-foreground mx-auto mb-8 max-w-2xl text-lg text-pretty sm:text-xl">
               A modern, fully-configured, and minimal Next.js starter template.
